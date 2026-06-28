@@ -164,6 +164,12 @@ async function run() {
   });
   expectStatus(invalidUsername, 400, 'registration rejects short username');
 
+  const longUsername = await request('/auth/register', {
+    method: 'POST',
+    body: { username: 'a'.repeat(51), email: 'long@example.com', password: 'Strong#123' }
+  });
+  expectStatus(longUsername, 400, 'registration rejects username longer than 50 characters');
+
   const invalidEmail = await request('/auth/register', {
     method: 'POST',
     body: { username: 'validuser', email: 'not-an-email', password: 'Strong#123' }

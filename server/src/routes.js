@@ -277,6 +277,12 @@ function validateRegister(body) {
     throw error;
   }
 
+  if (username.length > 50) {
+    const error = new Error('Username must be 50 characters or fewer.');
+    error.status = 400;
+    throw error;
+  }
+
   if (!email.includes('@')) {
     const error = new Error('A valid email is required.');
     error.status = 400;

@@ -48,6 +48,7 @@ export default function AuthPanel({ mode, busy, onModeChange, onSubmit, onClose 
             <input
               name="username"
               minLength="3"
+              maxLength="50"
               value={values.username}
               onChange={update}
               placeholder="playerone"
