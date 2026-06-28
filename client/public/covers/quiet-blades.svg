@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 800" role="img" aria-labelledby="title">
+  <title id="title">Quiet Blades cover</title>
+  <rect width="640" height="800" fill="#111827"/>
+  <path d="M0 0h640v800H0z" fill="#233047" opacity=".65"/>
+  <circle cx="454" cy="218" r="118" fill="#d8dee9"/>
+  <path d="M0 520c114-88 214-112 320-72 106 40 205 20 320-72v424H0z" fill="#0b111b"/>
+  <path d="M260 640 374 248l34 20-88 372z" fill="#d8dee9"/>
+  <path d="M294 640 182 298l38-20 118 362z" fill="#67e8f9"/>
+  <rect x="246" y="614" width="124" height="34" rx="17" fill="#eab308"/>
+  <text x="44" y="106" fill="#fffdf8" font-family="Arial, sans-serif" font-size="56" font-weight="800">QUIET</text>
+  <text x="44" y="166" fill="#67e8f9" font-family="Arial, sans-serif" font-size="56" font-weight="800">BLADES</text>
+</svg>

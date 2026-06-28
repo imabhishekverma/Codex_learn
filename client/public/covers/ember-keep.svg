@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 800" role="img" aria-labelledby="title">
+  <title id="title">Ember Keep cover</title>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#253247"/>
+      <stop offset="1" stop-color="#7a2f2f"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="800" fill="url(#bg)"/>
+  <path d="M0 560 168 392l120 96 104-170 248 242v240H0z" fill="#17212d"/>
+  <path d="M224 356h192v324H224z" fill="#2b3038"/>
+  <path d="M256 300h128v56H256z" fill="#39414f"/>
+  <path d="M286 680V548c0-38 68-38 68 0v132z" fill="#e46b38"/>
+  <path d="M320 184c44 82 66 136 66 164 0 36-30 66-66 66s-66-30-66-66c0-28 22-82 66-164z" fill="#ffc857"/>
+  <text x="48" y="106" fill="#fffdf8" font-family="Arial, sans-serif" font-size="62" font-weight="800">EMBER</text>
+  <text x="48" y="168" fill="#ffc857" font-family="Arial, sans-serif" font-size="62" font-weight="800">KEEP</text>
+</svg>

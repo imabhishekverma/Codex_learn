@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 800" role="img" aria-labelledby="title">
+  <title id="title">Botany Bay 9 cover</title>
+  <rect width="640" height="800" fill="#16302b"/>
+  <circle cx="320" cy="404" r="236" fill="#d8f3dc" opacity=".18"/>
+  <circle cx="320" cy="404" r="184" fill="#95d5b2" opacity=".18"/>
+  <path d="M320 622V338" stroke="#f7d36b" stroke-width="20" stroke-linecap="round"/>
+  <path d="M320 430c-112-12-158-74-138-186 108 16 158 78 138 186z" fill="#52b788"/>
+  <path d="M328 498c114-8 166-66 154-178-112 12-166 70-154 178z" fill="#74c69d"/>
+  <path d="M220 646h200l42 92H178z" fill="#2d6a4f"/>
+  <circle cx="480" cy="164" r="54" fill="#f7d36b"/>
+  <text x="44" y="106" fill="#fffdf8" font-family="Arial, sans-serif" font-size="58" font-weight="800">BOTANY</text>
+  <text x="44" y="166" fill="#f7d36b" font-family="Arial, sans-serif" font-size="58" font-weight="800">BAY 9</text>
+</svg>

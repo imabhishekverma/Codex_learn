@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 800" role="img" aria-labelledby="title">
+  <title id="title">Storm Harbor cover</title>
+  <defs>
+    <linearGradient id="storm" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#1e3a5f"/>
+      <stop offset="1" stop-color="#0f172a"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="800" fill="url(#storm)"/>
+  <path d="M0 540c88-34 168-34 240 0s152 34 240 0 128-34 160 0v260H0z" fill="#0e7490"/>
+  <path d="M0 604c92-30 172-30 240 0s152 30 240 0 128-30 160 0v196H0z" fill="#155e75"/>
+  <path d="M316 228 202 620h228z" fill="#f8fafc"/>
+  <path d="M316 228v392h114z" fill="#cbd5e1"/>
+  <path d="M170 636h300l-64 74H230z" fill="#7c2d12"/>
+  <path d="m384 128-46 116 72-18-62 128 124-174-74 18z" fill="#fde047"/>
+  <text x="44" y="108" fill="#fffdf8" font-family="Arial, sans-serif" font-size="58" font-weight="800">STORM</text>
+  <text x="44" y="168" fill="#67e8f9" font-family="Arial, sans-serif" font-size="58" font-weight="800">HARBOR</text>
+</svg>

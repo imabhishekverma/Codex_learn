@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 800" role="img" aria-labelledby="title">
+  <title id="title">Orbit Colony cover</title>
+  <rect width="640" height="800" fill="#17202b"/>
+  <circle cx="470" cy="170" r="92" fill="#e9d985"/>
+  <circle cx="442" cy="146" r="92" fill="#17202b"/>
+  <path d="M68 538c100-88 237-118 504-92" fill="none" stroke="#75dddd" stroke-width="24" opacity=".7"/>
+  <path d="M94 612c124-84 262-108 450-82" fill="none" stroke="#f9a03f" stroke-width="14" opacity=".85"/>
+  <g fill="#eaf2ef">
+    <circle cx="182" cy="438" r="44"/>
+    <circle cx="278" cy="408" r="34"/>
+    <circle cx="382" cy="416" r="48"/>
+  </g>
+  <g fill="#283747">
+    <rect x="144" y="438" width="80" height="132"/>
+    <rect x="246" y="408" width="64" height="150"/>
+    <rect x="340" y="416" width="84" height="170"/>
+  </g>
+  <text x="48" y="106" fill="#fffdf8" font-family="Arial, sans-serif" font-size="60" font-weight="800">ORBIT</text>
+  <text x="48" y="166" fill="#75dddd" font-family="Arial, sans-serif" font-size="60" font-weight="800">COLONY</text>
+</svg>

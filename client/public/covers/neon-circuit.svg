@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 800" role="img" aria-labelledby="title">
+  <title id="title">Neon Circuit cover</title>
+  <defs>
+    <linearGradient id="sky" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#141d2b"/>
+      <stop offset="0.52" stop-color="#26374f"/>
+      <stop offset="1" stop-color="#0f766e"/>
+    </linearGradient>
+    <linearGradient id="road" x1="0" x2="1">
+      <stop offset="0" stop-color="#f05d5e"/>
+      <stop offset="1" stop-color="#ffd166"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="800" fill="url(#sky)"/>
+  <path d="M72 620h496l-92 180H164z" fill="#101923"/>
+  <path d="M248 800 322 508 396 800" fill="url(#road)" opacity=".9"/>
+  <path d="M0 452h640v44H0z" fill="#59f8e8" opacity=".75"/>
+  <circle cx="320" cy="250" r="118" fill="#ffd166" opacity=".9"/>
+  <g fill="#111b26">
+    <rect x="64" y="256" width="62" height="230"/>
+    <rect x="154" y="188" width="86" height="298"/>
+    <rect x="414" y="216" width="72" height="270"/>
+    <rect x="520" y="286" width="54" height="200"/>
+  </g>
+  <text x="48" y="100" fill="#fffdf8" font-family="Arial, sans-serif" font-size="58" font-weight="800">NEON</text>
+  <text x="48" y="160" fill="#ffd166" font-family="Arial, sans-serif" font-size="58" font-weight="800">CIRCUIT</text>
+</svg>
